@@ -1,0 +1,18 @@
+﻿@page
+@model AddItemModel
+
+<h1>Add New Item</h1>
+
+<form method="post">
+
+    <label>Item Name:</label>
+
+    <input type="text" asp-for="ItemName" required />
+
+    <button type="submit">Add Item</button>
+
+</form>
+
+<br />
+
+<a href="/Items">View Items</a>
